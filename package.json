@@ -1,0 +1,29 @@
+{
+  "name": "cerasai-quickstart-node",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js starter kit for the CerasAI OpenAI- and Anthropic-compatible Inference API.",
+  "type": "module",
+  "main": "src/client.mjs",
+  "exports": {
+    ".": "./src/client.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/client.test.mjs",
+    "example:chat": "node examples/chat.mjs",
+    "example:stream": "node examples/stream.mjs",
+    "example:messages": "node examples/messages.mjs",
+    "example:tools": "node examples/tools.mjs"
+  },
+  "keywords": [
+    "cerasai",
+    "ai",
+    "inference",
+    "openai-compatible",
+    "anthropic-compatible",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
