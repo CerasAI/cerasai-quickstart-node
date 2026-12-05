@@ -27,13 +27,20 @@ Lightweight, zero-dependency Node.js 20+ starter kit for calling the [CerasAI In
    npm run example:tools
    ```
 
-### Active Models (Standard Mode)
-- `zai-org/GLM-5.3-Flash`
-- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
-- `zai-org/GLM-5.3`
-- `Qwen/Qwen3.8-27B`
-- `nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B`
-- `moonshotai/Kimi-K3.1-Pro`
+### Active Models
+<!-- CERASAI_MODELS_START -->
+| Model ID | Maker | Input / 1M | Cached Input / 1M | Output / 1M |
+| --- | --- | ---: | ---: | ---: |
+| `zai-org/GLM-5.3-Flash` | Z.ai | $0.15 | $0.03 | $0.50 |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017` | DeepSeek | $0.30 | $0.006 | $1.20 |
+| `zai-org/GLM-5.3` | Z.ai | $1.40 | $0.26 | $4.40 |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast` | DeepSeek | $0.36 | $0.0072 | $1.44 |
+| `zai-org/GLM-5.3-Fast` | Z.ai | $1.68 | $0.312 | $5.28 |
+| `zai-org/GLM-5.3-Flash-Fast` | Z.ai | $0.18 | $0.036 | $0.60 |
+| `moonshotai/Kimi-K3.1-Pro` | Moonshot AI | $6.00 | $0.30 | $30.00 |
+
+_Auto-synced from [`GET https://api.cerasai.cloud/v1/models`](https://api.cerasai.cloud/v1/models)._
+<!-- CERASAI_MODELS_END -->
 
 ### Run Tests
 ```bash
