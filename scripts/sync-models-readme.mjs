@@ -7,6 +7,9 @@ const START_MARKER = "<!-- CERASAI_MODELS_START -->";
 const END_MARKER = "<!-- CERASAI_MODELS_END -->";
 
 function formatUsd(value) {
+  if (value === null || value === undefined || value === "" || typeof value === "boolean") {
+    return "—";
+  }
   const num = Number(value);
   if (!Number.isFinite(num)) return "—";
   return `$${num.toLocaleString("en-US", {
